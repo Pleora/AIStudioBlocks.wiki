@@ -68,18 +68,23 @@ Enum entries are only meant to go inside a feature block of type enum. They shou
 
 ## Image Handling
 Blocks which are used to load, save and list images from the device the plugin is running on.
+
+***
+
 ### Save Image
 ![](ImH-save-image.png)  
+This will save the image stored in the variable selected by the dropdown with the name specified. By default it will be saved in the 'templates' folder of generic images but if 'class' is specified it will be saved under 'classes/class name' such that it can be used for AI classifier training. If 'date suffix' is checked a date will be appended to the filename to ensure unique naming.
 
 ***
 
 ### List Images
 ![](ImH-list-images.png)  
-
+Returns a list of image names. If class is not specified this is the contents of the 'templates' folder otherwise the contents of the 'classes/class name' folder.
 ***
 
 ### Load Image
 ![](ImH-load-image.png)  
+Attempt to load an image from the templates folder or, optionally, from an image class folder. The image is returned 'as is' by default but a conversion to BGR or grayscale may optionally be specified with the dropdown.
 
 ***
 
@@ -90,6 +95,7 @@ These blocks are used for GPIO control.
 
 ### GPIO Init
 ![](GPIO-init.png)  
+These blocks are for initializing GPIO pins and must only be used in the 'Setup GPIO' block. The pin number can be selected and whether or not to detect events. If events are to be detected 
 
 ***
 
