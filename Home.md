@@ -1,1 +1,3 @@
-Welcome to the AIStudioBlocks wiki!
+![](studio-logo.png)
+***
+![](menu-main.png)
