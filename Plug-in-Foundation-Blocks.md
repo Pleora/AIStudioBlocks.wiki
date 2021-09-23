@@ -9,47 +9,48 @@ These blocks are 'one of a kind' blocks of which there can be only one active in
 ![](PIFI-source-init.png)  
 This is executed when your plugin first loads and can be used to initialize variables or any other one time code which needs to run. On a multi-source device this will run once per source.
 ### Plug-in Control
-![](PIFI-plugin-control.png)
+![](PIFI-plugin-control.png)  
 This block contains the plug-in control interface items in the menu below.
 ### Process 'img'
-![](PIFI-process-img.png)
+![](PIFI-process-img.png)  
 This is the main entry point for image processing. There is a special variable called 'img' which is the frame captured by the camera. When this block of instructions finishes, whatever is in the img variable will be transmitted.
 ### Setup GPIOs
-![](PIFI-setup-gpio.png)
+![](PIFI-setup-gpio.png)  
 Use this block for GPIO init blocks to initialize the GPIO pins on the device. Currently only Jetson is supported.
 ## Plug-in Control Items
 Blocks used to create a plugin control interface. On a GigEVision device such as the Pleora AIGateway they become GenICam nodes.
 ### Create ROI
-![](PICI-create-ROI.png)
+![](PICI-create-ROI.png)  
 This block creates four plug-in control nodes for x, y, width and height and stores them as class variables. Change the default 'window' to another name to customize these variables. A fifth dynamic variable is created which is a rectangle object that can be used for various drawing and cropping functions. Use the numeric fields to set an initial value.
 ### Create Color
-![](PICI-create-color.png)
+![](PICI-create-color.png)  
 This block creates three plug-in control nodes for the components of a color and stores them as class variables. Change the default 'color' to another name to customize these variables and optionally change the color space for RGB or HSV. A fourth dynamic variable is created which is a color object that can be used for various drawing and filtering functions. Use the numeric fields to set an initial value.
 ### Plug-in Control Feature
-![](PICI-plugin-control-feature.png)
-This is a generic plug-in control feature which can have various types such as integer, string, float, enum or command. Changing the 'name' creates a class variable in which the chosen value will exist for all types except command. Description and range should be set for constraints and by checking the 'Change Action' box it is possible to run arbitrary code when the value is changed. The layout of this feature changes depending on the type. For example an enum feature ![](PICI-feature-enum.png) will have space for enum items and a command feature will require the execution of some action. ![](PICI-feature-command.png)
+![](PICI-plugin-control-feature.png)  
+This is a generic plug-in control feature which can have various types such as integer, string, float, enum or command. Changing the 'name' creates a class variable in which the chosen value will exist for all types except command. Description and range should be set for constraints and by checking the 'Change Action' box it is possible to run arbitrary code when the value is changed. The layout of this feature changes depending on the type. For example an enum feature ![](PICI-feature-enum.png)  
+will have space for enum items and a command feature will require the execution of some action. ![](PICI-feature-command.png)
 ### Enum
-![](PICI-enum.png)
+![](PICI-enum.png)  
 Enum entries are only meant to go inside a feature block of type enum. They should have both numerical and text values. The numerical values must be unique.
 ## Image Handling
 Blocks which are used to load, save and list images from the device the plugin is running on.
 ### Save Image
-![](ImH-save-image.png)
+![](ImH-save-image.png)  
 ### List Images
-![](ImH-list-images.png)
+![](ImH-list-images.png)  
 ### Load Image
-![](ImH-load-image.png)
+![](ImH-load-image.png)  
 ## GPIO Control
 These blocks are used for GPIO control.
 ### GPIO Init
-![](GPIO-init.png)
+![](GPIO-init.png)  
 ### GPIO Read
-![](GPIO-read.png)
+![](GPIO-read.png)  
 ### GPIO Write
-![](GPIO-write.png)
+![](GPIO-write.png)  
 ### GPIO Event
-![](GPIO-event.png)
+![](GPIO-event.png)  
 ### GPIO Wait
-![](GPIO-wait.png)
+![](GPIO-wait.png)  
 ### GPIO State
-![](GPIO-state.png)
+![](GPIO-state.png)  
