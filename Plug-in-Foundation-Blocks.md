@@ -1,10 +1,17 @@
 ![](menu-foundation.png)
+
 ***
 
 # Plug-in Foundation Blocks
 These are the foundation blocks which form the entry points, interface and overall structure of your plug-in. They represent internal and external interfaces specific to plug-ins.
+
+***
+
 ## Plug-in Feature Initialization
 These blocks are 'one of a kind' blocks of which there can be only one active in a workspace at a time.
+
+***
+
 ### Source Init
 ![](PIFI-source-init.png)  
 This is executed when your plugin first loads and can be used to initialize variables or any other one time code which needs to run. On a multi-source device this will run once per source.
