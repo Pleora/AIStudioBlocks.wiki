@@ -95,29 +95,38 @@ These blocks are used for GPIO control.
 
 ### GPIO Init
 ![](GPIO-init.png)  
-These blocks are for initializing GPIO pins and must only be used in the 'Setup GPIO' block. The pin number can be selected and whether or not to detect events. If events are to be detected 
+These blocks are for initializing GPIO pins and must only be used in the 'Setup GPIO' block. The pin number can be selected and whether or not to detect events. If events are to be detected several other options are presented.  
+![](GPIO-init-event.png)  
+Rising, falling or both edges may be detected, debounce can be set and an event action can be created which will be triggered when the event is detected.  
+If output is selected the user may set the initial value to be asserted on this pin.
+![](GPIO-init-output.png)  
 
 ***
 
 ### GPIO Read
 ![](GPIO-read.png)  
+Return the current value of an input pin. The return value is a GPIO State object but can be used as a truth value or as zero or one.
 
 ***
 
 ### GPIO Write
 ![](GPIO-write.png)  
+Write a value to an input pin. The value should be a GPIO State block.
 
 ***
 
 ### GPIO Event
 ![](GPIO-event.png)  
+This block will return True or False depending on whether an event has been detected on a pin. Once called the event state will be cleared.
 
 ***
 
 ### GPIO Wait
 ![](GPIO-wait.png)  
+**CAUTION** This block will wait for an event but can wait forever if a timeout is not set. Use with caution in the image processing pipeline.
 
 ***
 
 ### GPIO State
 ![](GPIO-state.png)  
+This is an object representing the value of a GPIO, either high or low. Programmatically these will be zero or one.
