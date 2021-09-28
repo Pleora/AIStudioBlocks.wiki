@@ -53,6 +53,7 @@ Use this block to access the various fields in a shape. Depending on the dropdow
 ***
 
 ## Drawing
+Blocks used for drawing on an image.
 
 ***
 
@@ -80,71 +81,83 @@ Draw text on the image at specified x,y coordinates. Several fonts may be chosen
 
 ***
 
-## image
+## Images
+Blocks for the creation and manipulation of images.
 
 ***
 
-### add-images
+### Add Images
 ![](BCV-image-add-images.png)  
+Used to add two images of the same size and number of channels together. The weights determine the amount of blending with an optional scale factor (gamma) added to each point.
 
 ***
 
-### convert-image
+### Convert Image
 ![](BCV-image-convert-image.png)  
+Convert an image to a different color space.
 
 ***
 
-### copy-image
+### Copy Image
 ![](BCV-image-copy-image.png)  
+Make a copy of an image. By default assignment of an image to another variable is a reference to the original image. The image may also be 'zeroed' meaning it will be blank.
 
 ***
 
-### copy-to
+### Copy Small Image to Big Image
 ![](BCV-image-copy-to.png)  
-
+Copy a smaller image to a larger one at a certain point with an optional alpha blending factor from 0.0 - 1.0.
 ***
 
-### count-nonzero
+### Count Nonzero Pixels
 ![](BCV-image-count-nonzero.png)  
+Return the number of non-zero pixels found in an image.
 
 ***
 
-### create-blank
+### Create Blank Image
 ![](BCV-image-create-blank.png)  
+Create a new blank image.
 
 ***
 
-### crop-image
+### Crop Image
 ![](BCV-image-crop-image.png)  
+Extract a rectangle from an image with the option to take one or all channels. Note that if a single channel is taken it is a 'slice' meaning that it is a reference to the channel which can be manipulated to change the original image. For example, the red channel could be extracted and then desaturated to remove red from an image.
 
 ***
 
-### flip-image
+### Flip Image
 ![](BCV-image-flip-image.png)  
+Flip an image horizontally, vertically or in both directions.
 
 ***
 
-### image-info
+### Image Information
 ![](BCV-image-image-info.png)  
+Extract width, height and number of channels from an image.
 
 ***
 
-### image-operation
+### Image Operation
 ![](BCV-image-image-operation.png)  
+Perform various bitwise operations on an image. The operations may be done in place or may make a copy into a new image. These are binary functions with the exception of the NOT operation and the second argument may be either a scalar or a vector such as another image. All of the operations other than '//' (floor division) may also be performed with a mask representing the regions which should be excluded from the operation.
 
 ***
 
-### rotate-image
+### Rotate Image
 ![](BCV-image-rotate-image.png)  
+Rotate image by 90, 180 or 270 degrees.
 
 ***
 
-### scale-image
+### Scale Image
 ![](BCV-image-scale-image.png)  
+Scale an image either by percentage or into a fixed size. If aspect ratio is not preserved then different scale factors may be applied to width and height. Different algorithms may be chosen with INTER_AREA generally best for shrinking and either INTER_CUBIC (slow) or INTER_LINEAR (faster) working best for enlarging.
 
 ***
 
-## filters
+## Filters
 
 ***
 
