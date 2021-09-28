@@ -192,13 +192,13 @@ A kernel is simply a small two dimensional array used for image transformation o
 
 ***
 
-### Threshold
+### Threshold Image
 ![](BCV-filters-threshold.png)  
 Perform thresholding on an image. Generally only useful on 1 channel (grey) images, this block will set pixels to zero or one if they are within the ranges specified. See the [OpenCV documentation](https://docs.opencv.org/3.4.15/d7/dd0/tutorial_js_thresholding.html)
 
 ***
 
-### transform
+### Transform Image
 ![](BCV-filters-transform.png)  
 Perform morphological transforms of an image. See the [OpenCV documentation](https://docs.opencv.org/3.4.15/d4/d76/tutorial_js_morphological_ops.html) for more information.
 
@@ -208,26 +208,23 @@ Perform morphological transforms of an image. See the [OpenCV documentation](htt
 In OpenCV a 'contour', often called a 'blob' is a structure that represents a region within an image. They can be detected and isolated in various ways such as by color thresholding and masking or edge detection. Once isolated they can be used in various ways such as by drawing a bounding circle or rectangle and extracting information from them such as their area or location.
 ***
 
-### contour-info
+### Contour Info
 ![](BCV-blob-contour-info.png)  
 
 ***
 
-### filter-contours
+### Filter Contours
 ![](BCV-blob-filter-contours.png)  
 
 ***
 
-### find-blob
+### Find Blobs
 ![](BCV-blob-find-blob.png)  
 
-***
-
-### find-blob-expanded
 ![](BCV-blob-find-blob-expanded.png)  
 
 ***
 
-### find-contours
+### Find Contours
 ![](BCV-blob-find-contours.png)  
 
