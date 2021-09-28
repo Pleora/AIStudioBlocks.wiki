@@ -9,7 +9,7 @@ These are the basic building blocks of standard machine vision applications. Man
 ***
 
 ## Blob (Contour) Analysis
-
+In OpenCV a 'contour', often called a 'blob' is a structure that represents a region within an image. They can be detected and isolated in various ways such as by color thresholding and masking or edge detection. Once isolated they can be used in various ways such as by drawing a bounding circle or rectangle and extracting information from them such as their area or location.
 ***
 
 ### contour-info
