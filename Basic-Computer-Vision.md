@@ -52,27 +52,31 @@ Use this block to access the various fields in a shape. Depending on the dropdow
 
 ***
 
-## draw
+## Drawing
 
 ***
 
-### contours
+### Draw Contours
 ![](BCV-draw-contours.png)  
+Convenience block to draw an entire list of contours. The dropdown can be used to select various shapes such as plain, rectangle, polygon, ellipse or convex hull. ID may be used to draw only a particular index but -1 by default will draw them all. Thickness determines line weight with a value of -1 causing the contours to be filled.
 
 ***
 
-### mark
+### Draw Mark
 ![](BCV-draw-mark.png)  
+Make a mark at a point in the image. This may be a cross, tilted cross, star, diamond, square or triangle. Use size and thickness to control the size and line weight of the mark
 
 ***
 
-### shape
+### Draw Shape
 ![](BCV-draw-shape.png)  
+General purpose shape drawing block capable of drawing rectangles, circles, ellipses, contours and lines. Thickness determines line weight with -1 indicating the shape should be filled. Selecting a different type of object changes the inputs.
 
 ***
 
-### text
+### Draw Text
 ![](BCV-draw-text.png)  
+Draw text on the image at specified x,y coordinates. Several fonts may be chosen along with the scale and thickness of the text.
 
 ***
 
