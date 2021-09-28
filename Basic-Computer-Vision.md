@@ -135,7 +135,7 @@ Flip an image horizontally, vertically or in both directions.
 
 ### Image Information
 ![](BCV-image-image-info.png)  
-Extract width, height and number of channels from an image.
+Extract width, height or number of channels from an image.
 
 ***
 
@@ -161,38 +161,46 @@ Scale an image either by percentage or into a fixed size. If aspect ratio is not
 
 ***
 
-### background-subtractor
+### Background Subtractor
 ![](BCV-filters-background-subtractor.png)  
+Creates a background subtractor. This is a long lived object so it should be created in the 'Source Init' block and assigned to a class variable. Once created new images can be applied to it and it will use a configurable history to determine which parts of the image are static and which parts have changed because of motion. The 'apply' block returns a mask which can be drawn or used for other image operations.  
+![](BCV-filters-background-subtractor-apply.png)  
 
 ***
 
-### blur
+### Blur Image
 ![](BCV-filters-blur.png)  
+Blur an image using various different algorithms.
 
 ***
 
-### canny
+### Canny Edge Detection
 ![](BCV-filters-canny.png)  
+Perform Canny Edge Detection on an image. The thresholds determine how sensitive the algorithm is to edge transitions.
 
 ***
 
-### color-filter
+### Color Filter
 ![](BCV-filters-color-filter.png)  
+Use a high and low color range to filter out parts of an image. Returns a mask where every pixels channel values are 0 or 1 if their value is within the range specified by the high and low colors.
 
 ***
 
-### kernel
+### Kernel
 ![](BCV-filters-kernel.png)  
+A kernel is simply a small two dimensional array used for image transformation operations. See the 'Transform' block.
 
 ***
 
-### threshold
+### Threshold
 ![](BCV-filters-threshold.png)  
+Perform thresholding on an image. Generally only useful on 1 channel (grey) images, this block will set pixels to zero or one if they are within the ranges specified. See the [OpenCV documentation](https://docs.opencv.org/3.4.15/d7/dd0/tutorial_js_thresholding.html)
 
 ***
 
 ### transform
 ![](BCV-filters-transform.png)  
+Perform morphological transforms of an image. See the [OpenCV documentation](https://docs.opencv.org/3.4.15/d4/d76/tutorial_js_morphological_ops.html) for more information.
 
 ***
 
