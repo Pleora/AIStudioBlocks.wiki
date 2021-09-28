@@ -8,37 +8,41 @@ These are the basic building blocks of standard machine vision applications. Man
 
 ***
 
-## BO
+## Basic Objects
+These are the basic objects or primitives that are used and returned by the various computer vision blocks. For example, a rectangle object may be returned from a function to find the bounding rectangle of a contour (blob) and could then be used to crop an image or draw a rectangle. There is also a block to extract information from these objects.
 
 ***
 
 ### circle
-![](BCV-BO-circle.png)
+![](BCV-BO-circle.png)  
+Circle object with a center (x,y) and radius.
 
 ***
 
 ### color
-![](BCV-BO-color.png)
+![](BCV-BO-color.png)  
+Color object for a 1 or 3 channel color. Use dropdown to select RGB, BGR, HSV or GRAY.
+![](BCV-BO-color-dropdown.png)
 
 ***
 
 ### ellipse
-![](BCV-BO-ellipse.png)
+![](BCV-BO-ellipse.png)  
 
 ***
 
 ### point
-![](BCV-BO-point.png)
+![](BCV-BO-point.png)  
 
 ***
 
 ### rectangle
-![](BCV-BO-rectangle.png)
+![](BCV-BO-rectangle.png)  
 
 ***
 
 ### shape-fields
-![](BCV-BO-shape-fields.png)
+![](BCV-BO-shape-fields.png)  
 
 ***
 
@@ -47,22 +51,22 @@ These are the basic building blocks of standard machine vision applications. Man
 ***
 
 ### contours
-![](BCV-draw-contours.png)
+![](BCV-draw-contours.png)  
 
 ***
 
 ### mark
-![](BCV-draw-mark.png)
+![](BCV-draw-mark.png)  
 
 ***
 
 ### shape
-![](BCV-draw-shape.png)
+![](BCV-draw-shape.png)  
 
 ***
 
 ### text
-![](BCV-draw-text.png)
+![](BCV-draw-text.png)  
 
 ***
 
@@ -71,62 +75,62 @@ These are the basic building blocks of standard machine vision applications. Man
 ***
 
 ### add-images
-![](BCV-image-add-images.png)
+![](BCV-image-add-images.png)  
 
 ***
 
 ### convert-image
-![](BCV-image-convert-image.png)
+![](BCV-image-convert-image.png)  
 
 ***
 
 ### copy-image
-![](BCV-image-copy-image.png)
+![](BCV-image-copy-image.png)  
 
 ***
 
 ### copy-to
-![](BCV-image-copy-to.png)
+![](BCV-image-copy-to.png)  
 
 ***
 
 ### count-nonzero
-![](BCV-image-count-nonzero.png)
+![](BCV-image-count-nonzero.png)  
 
 ***
 
 ### create-blank
-![](BCV-image-create-blank.png)
+![](BCV-image-create-blank.png)  
 
 ***
 
 ### crop-image
-![](BCV-image-crop-image.png)
+![](BCV-image-crop-image.png)  
 
 ***
 
 ### flip-image
-![](BCV-image-flip-image.png)
+![](BCV-image-flip-image.png)  
 
 ***
 
 ### image-info
-![](BCV-image-image-info.png)
+![](BCV-image-image-info.png)  
 
 ***
 
 ### image-operation
-![](BCV-image-image-operation.png)
+![](BCV-image-image-operation.png)  
 
 ***
 
 ### rotate-image
-![](BCV-image-rotate-image.png)
+![](BCV-image-rotate-image.png)  
 
 ***
 
 ### scale-image
-![](BCV-image-scale-image.png)
+![](BCV-image-scale-image.png)  
 
 ***
 
@@ -135,37 +139,37 @@ These are the basic building blocks of standard machine vision applications. Man
 ***
 
 ### background-subtractor
-![](BCV-filters-background-subtractor.png)
+![](BCV-filters-background-subtractor.png)  
 
 ***
 
 ### blur
-![](BCV-filters-blur.png)
+![](BCV-filters-blur.png)  
 
 ***
 
 ### canny
-![](BCV-filters-canny.png)
+![](BCV-filters-canny.png)  
 
 ***
 
 ### color-filter
-![](BCV-filters-color-filter.png)
+![](BCV-filters-color-filter.png)  
 
 ***
 
 ### kernel
-![](BCV-filters-kernel.png)
+![](BCV-filters-kernel.png)  
 
 ***
 
 ### threshold
-![](BCV-filters-threshold.png)
+![](BCV-filters-threshold.png)  
 
 ***
 
 ### transform
-![](BCV-filters-transform.png)
+![](BCV-filters-transform.png)  
 
 ***
 
@@ -174,25 +178,25 @@ In OpenCV a 'contour', often called a 'blob' is a structure that represents a re
 ***
 
 ### contour-info
-![](BCV-blob-contour-info.png)
+![](BCV-blob-contour-info.png)  
 
 ***
 
 ### filter-contours
-![](BCV-blob-filter-contours.png)
+![](BCV-blob-filter-contours.png)  
 
 ***
 
 ### find-blob
-![](BCV-blob-find-blob.png)
+![](BCV-blob-find-blob.png)  
 
 ***
 
 ### find-blob-expanded
-![](BCV-blob-find-blob-expanded.png)
+![](BCV-blob-find-blob-expanded.png)  
 
 ***
 
 ### find-contours
-![](BCV-blob-find-contours.png)
+![](BCV-blob-find-contours.png)  
 
