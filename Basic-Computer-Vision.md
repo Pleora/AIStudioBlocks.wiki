@@ -47,7 +47,7 @@ Rectangle object with upper left point as well as a width and height. This is th
 
 ### Shape Fields Access
 ![](BCV-BO-shape-fields.png)  
-Use this block to access the various fields in a shape. Depending on the dropdown there will be different fields available. For example an ellipse:
+Use this block to access the various fields in a shape. Depending on the dropdown there will be different fields available. For example an ellipse:  
 ![](BCV-BO-shape-fields-dropdown1.png) ![](BCV-BO-shape-fields-dropdown2.png)  
 
 ***
