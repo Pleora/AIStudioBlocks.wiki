@@ -1,6 +1,6 @@
-***
-
 ![Basic Computer Vision Menu](menu-basic-vision.png)  
+
+***
 
 # Basic Computer Vision
 
