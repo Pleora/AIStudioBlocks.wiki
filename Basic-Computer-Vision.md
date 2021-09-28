@@ -13,36 +13,42 @@ These are the basic objects or primitives that are used and returned by the vari
 
 ***
 
-### circle
+### Circle
 ![](BCV-BO-circle.png)  
 Circle object with a center (x,y) and radius.
 
 ***
 
-### color
+### Color
 ![](BCV-BO-color.png)  
 Color object for a 1 or 3 channel color. Use dropdown to select RGB, BGR, HSV or GRAY.
 ![](BCV-BO-color-dropdown.png)
 
 ***
 
-### ellipse
+### Ellipse
 ![](BCV-BO-ellipse.png)  
+Ellipse object with a center, major/minor axii lengths and an angle.
 
 ***
 
-### point
+### Point
 ![](BCV-BO-point.png)  
+Simple x,y object. Can also represent other pairs such as width/height.
 
 ***
 
-### rectangle
+### Rectangle
 ![](BCV-BO-rectangle.png)  
+Rectangle object with upper left point as well as a width and height. This is the 'native' representation of a rectangle but the dropdown can also be used to input the bottom right point instead of width/height.
+![](BCV-BO-rectangle-dropdown.png)  
 
 ***
 
-### shape-fields
+### Shape Fields Access
 ![](BCV-BO-shape-fields.png)  
+Use this block to access the various fields in a shape. Depending on the dropdown there will be different fields available. For example an ellipse:
+![](BCV-BO-shape-fields-dropdown1.png) ![](BCV-BO-shape-fields-dropdown2.png)  
 
 ***
 
