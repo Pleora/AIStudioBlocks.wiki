@@ -40,6 +40,6 @@ Movement detection algorithm implemented with the background subtractor. Returns
 
 ***
 ## Template Matching
-## Find Copies
+### Find Copies
 ![find copies](ACV-template-matching.png)  
 Search for copies of a small template image in a larger image. Returns a list of rectangles. This algorithm uses 'Non Max Suppression' to find the best match when there are multiple overlapping matches in a given region. Use the match threshold and overlap threshold to fine tune the results. See the [OpenCV documentation](https://docs.opencv.org/3.4.15/de/da9/tutorial_template_matching.html) for more information.
