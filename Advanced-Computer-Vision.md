@@ -20,7 +20,7 @@ Creates an object which can align images to a reference. Store this object in a 
 
 ![image-align](ACV-image-align-set-ref.png)  
 
-After a reference image has been set, pass the image to be aligned into this block. An aligned copy of the reference image will be returned.
+After a reference image has been set, pass the image to be aligned into this block. An aligned copy of the reference image will be returned.  
 ![image-align](ACV-image-align-align.png)  
 
 ***
