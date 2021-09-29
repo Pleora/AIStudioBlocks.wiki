@@ -5,3 +5,4 @@
 * [Plug-in Foundation Blocks](Plug-in-Foundation-Blocks)
 * [Standard Programming](Standard-Programming)
 * [Basic Computer Vision](Basic-Computer-Vision)
+* [Advanced Computer Vision](Advanced-Computer-Vision)
