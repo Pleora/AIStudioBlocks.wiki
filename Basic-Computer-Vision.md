@@ -210,21 +210,25 @@ In OpenCV a 'contour', often called a 'blob' is a structure that represents a re
 
 ### Contour Info
 ![](BCV-blob-contour-info.png)  
+Extract information and objects from a contour.
 
 ***
 
 ### Filter Contours
 ![](BCV-blob-filter-contours.png)  
+Given a list of contours return a filtered subset based on various criteria. Contour area, area of the bounding rectangle, length of the long and short sides are all given in pixels. Filtering by shape is a special case where the arc percentage can be used to tweak the sensitivity of what is considered a 'side' of a shape.
 
 ***
 
 ### Find Blobs
 ![](BCV-blob-find-blob.png)  
-
+This is an example routine showing a general way of performing blob finding. Dragging this block into the workspace will create a method which can be used like so:  
+![](BCV-blob-find-blob-usage.png)  
+Since this is a method it is possible to right-click and select 'Expand block' to see the contents of the routine. This allows parameters such as the filter or thresholding to be changed.  
 ![](BCV-blob-find-blob-expanded.png)  
 
 ***
 
 ### Find Contours
 ![](BCV-blob-find-contours.png)  
-
+Find contours, AKA 'blobs' in an image. For this to work properly an image should be grayscale and have previously had some form of thresholding or edge detection applied to it. For more information please see the [OpenCV documentation](https://docs.opencv.org/3.4.15/df/d0d/tutorial_find_contours.html).
