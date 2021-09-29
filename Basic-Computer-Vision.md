@@ -231,4 +231,4 @@ Since this is a method it is possible to right-click and select 'Expand block' t
 
 ### Find Contours
 ![](BCV-blob-find-contours.png)  
-Find contours, AKA 'blobs' in an image. For this to work properly an image should be grayscale and have previously had some form of thresholding or edge detection applied to it. For more information please see the [OpenCV documentation](https://docs.opencv.org/3.4.15/df/d0d/tutorial_find_contours.html).
+Find contours, AKA 'blobs' in an image. For this to work properly an image should have previously had some form of thresholding or edge detection applied to it. For more information please see the [OpenCV documentation](https://docs.opencv.org/3.4.15/df/d0d/tutorial_find_contours.html).
