@@ -1,5 +1,5 @@
 ![](studio-logo.png)
-# Pleora AIStudio Blocks Documentation
+# Pleora eBUS AI Studio Blocks Documentation
 ***
 ![](menu-main.png)  
 * [Plug-in Foundation Blocks](Plug-in-Foundation-Blocks)
