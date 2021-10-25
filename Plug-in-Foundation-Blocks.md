@@ -95,7 +95,7 @@ These blocks are used for GPIO control.
 
 ### GPIO Init
 ![](GPIO-init.png)  
-These blocks are for initializing GPIO pins and must only be used in the 'Setup GPIO' block. The pin number can be selected and whether or not to detect events. If events are to be detected several other options are presented.  
+These blocks are for initializing GPIO pins and must only be used in the 'Setup GPIO' block. The pin number can be selected and whether or not to detect events. If events are to be detected several other options are presented.  IMPORTANT: the various GPIO blocks below will only have pins available which have been initialized with a GPIO Init block.
 ![](GPIO-init-event.png)  
 Rising, falling or both edges may be detected, debounce can be set and an event action can be created which will be triggered when the event is detected. If output is selected the user may set the initial value to be asserted on this pin.
 ![](GPIO-init-output.png)  
