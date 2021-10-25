@@ -73,7 +73,7 @@ Blocks which are used to load, save and list images from the device the plugin i
 
 ### Save Image
 ![](ImH-save-image.png)  
-This will save the image stored in the variable selected by the dropdown with the name specified. By default it will be saved in the 'templates' folder of generic images but if 'class' is specified it will be saved under 'classes/class name' such that it can be used for AI classifier training. If 'date suffix' is checked a date will be appended to the filename to ensure unique naming.
+This will save the image stored in the variable selected by the dropdown with the name specified. By default it will be saved in the 'templates' folder of generic images but if 'class' is specified it will be saved under 'classes/class name' such that it can be used for AI classifier training. When doing this it is usually desirable to set the target project to an AI Classifier project. If 'date suffix' is checked a date will be appended to the filename to ensure unique naming.
 
 ***
 
