@@ -16,7 +16,7 @@ Use this block on an image to find the first non-zero pixel on a given line from
 ## Image Alignment
 ### Image Align
 ![image-align](ACV-image-align.png)  
-Creates an object which can align images to a reference. Store this object in a class variable for re-use. This uses feature detection algorithms such as [ORB](https://docs.opencv.org/3.4.15/d1/d89/tutorial_py_orb.html) or [AKAZE](https://docs.opencv.org/3.4.15/d8/d30/classcv_1_1AKAZE.html) to generate keypoints and then uses either a brute force or Flann based pattern matcher to create a homography map of the reference image for use in alignment. Once created a reference image can be set which will be aligned to subsequent images.  
+Creates an object which can align images to a reference. Store this object in a class variable for re-use. This uses feature detection algorithms such as [ORB](https://docs.opencv.org/3.4.15/d1/d89/tutorial_py_orb.html) or [AKAZE](https://docs.opencv.org/3.4.15/d8/d30/classcv_1_1AKAZE.html) to generate keypoints and then uses either a brute force or Flann based pattern matcher to create a homography map of the reference image for use in alignment. Once created a reference image can be set which will be aligned to subsequent images. AKAZE is generally more CPU intensive particularly with higher resolution images.
 
 ![image-align](ACV-image-align-set-ref.png)  
 
