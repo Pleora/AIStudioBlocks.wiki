@@ -48,9 +48,12 @@ This block creates three plug-in control nodes for the components of a color and
 ***
 
 ### Plug-in Control Feature
-![](PICI-plugin-control-feature.png)  
-This is a generic plug-in control feature which can have various types such as integer, string, float, enum or command. Changing the 'name' creates a class variable in which the chosen value will exist for all types except command. Description and range should be set for constraints and by checking the 'Change Action' box it is possible to run arbitrary code when the value is changed. The layout of this feature changes depending on the type. For example an enum feature ![](PICI-feature-enum.png)  
-will have space for enum items and a command feature will require the execution of some action. ![](PICI-feature-command.png)
+![PICI-plugin-control-feature-1_1](https://user-images.githubusercontent.com/36278576/167009880-b90b6981-8b3d-464a-8695-687ebf6125a1.png)  
+This is a generic plug-in control feature which can have various types such as integer, string, float, enum or command. Changing the 'name' creates a class variable in which the chosen value will exist for all types except command. Changing the 'display_name' will be reflected on the "Plug-in Controller' when running your plugin. Description will provide a tool-tip hint of the feature. 'Min', 'max', and 'inc' should be set for constraints. And finally, by checking the 'Change Action' box it is possible to run arbitrary code when the value is changed. 
+
+The layout of this feature changes depending on the type. For example an enum feature (shown below) will have space for enum items: ![PIC-feature-enum-1_1](https://user-images.githubusercontent.com/36278576/167009947-a0ebdddb-18fc-45c9-b0b5-62c53bf06158.png)
+
+The command feature (shown below) will require the execution of some action: ![PICI-feature-command-1_1](https://user-images.githubusercontent.com/36278576/167009985-72214aa0-b64d-4907-8e56-9b1718f19643.png)
 
 ***
 
