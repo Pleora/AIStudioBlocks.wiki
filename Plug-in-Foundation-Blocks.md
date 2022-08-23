@@ -18,6 +18,12 @@ This is executed when your plugin first loads and can be used to initialize vari
 
 ***
 
+### Source Deinit
+![image](https://user-images.githubusercontent.com/36278576/186232863-a47933f7-1873-47a9-89f9-d6205d8aea4a.png)  
+_This is an optional block._ It is executed when your plugin exits and can be used to clean-up or close objects.
+
+***
+
 ### Plug-in Control
 ![](PIFI-plugin-control.png)  
 This block contains the plug-in control interface items in the menu below.
