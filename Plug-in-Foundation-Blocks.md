@@ -82,6 +82,21 @@ Enum entries are only meant to go inside a feature block of type enum. They shou
 
 ***
 
+## UI Blocks
+Blocks that are used to modify the look of the plugin, when in runtime. 
+
+***
+
+### UI Modifier
+This is used to wrap a collection of plug-in control features into it's own CSS. This is helpful to put items into a group with a custom border, make buttons align side-by-side, or even override text styles and colours.
+
+***
+
+### CSS Data Text
+This is used with the "UI Modifier". CSS data is written into this block and attached to the "UI Modfier -> CSS Data" connector.
+
+***
+
 ## Image Handling
 Blocks which are used to load, save and list images from the device the plugin is running on.
 
