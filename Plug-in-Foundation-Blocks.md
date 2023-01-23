@@ -66,9 +66,13 @@ This block creates three plug-in control nodes for the components of a color and
 This is a generic plug-in control feature which can have various types such as integer, string, float, enum or command. Changing the 'name' creates a class variable in which the chosen value will exist for all types except command. Changing the 'display_name' will be reflected on the "Plug-in Controller' when running your plugin. Description will provide a tool-tip hint of the feature. 'Min', 'max', and 'inc' should be set for constraints. The 'Change Action' checkbox makes it possible to run arbitrary code when the value is changed. 
 The 'Save Value' checkbox option will enable the control to save it's value. These values then are automatically loaded the next time the plug-in is activated. The 'UI Mutators' checkbox will show the mutator settings that can be applied to this control. More detail on UI Mutators can be found later in this section. 
 
-The layout of this feature changes depending on the type. For example an enum feature (shown below) will have space for enum items: ![PIC-feature-enum-1_1](https://user-images.githubusercontent.com/36278576/167009947-a0ebdddb-18fc-45c9-b0b5-62c53bf06158.png)
+The layout of this feature changes depending on the type. For example an enum feature (shown below) will have space for enum items: 
+![feature_enum_block](https://user-images.githubusercontent.com/36278576/214148679-4c4ab710-cba1-488e-be74-7b6b41f043f4.png)
 
-The command feature (shown below) will require the execution of some action: ![PICI-feature-command-1_1](https://user-images.githubusercontent.com/36278576/167009985-72214aa0-b64d-4907-8e56-9b1718f19643.png)
+
+The command feature (shown below) will require the execution of some action: 
+![feature_command_block](https://user-images.githubusercontent.com/36278576/214148728-44146104-30f7-4329-9001-748c384284d1.png)
+
 
 ***
 
