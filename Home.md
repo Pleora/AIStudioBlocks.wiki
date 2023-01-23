@@ -6,3 +6,4 @@
 * [Standard Programming](Standard-Programming)
 * [Basic Computer Vision](Basic-Computer-Vision)
 * [Advanced Computer Vision](Advanced-Computer-Vision)
+* [Custom Script Blocks](Custom-Script-Blocks)
