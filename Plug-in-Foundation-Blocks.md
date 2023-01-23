@@ -61,8 +61,10 @@ This block creates three plug-in control nodes for the components of a color and
 ***
 
 ### Plug-in Control Feature
-![PICI-plugin-control-feature-1_1](https://user-images.githubusercontent.com/36278576/167009880-b90b6981-8b3d-464a-8695-687ebf6125a1.png)  
-This is a generic plug-in control feature which can have various types such as integer, string, float, enum or command. Changing the 'name' creates a class variable in which the chosen value will exist for all types except command. Changing the 'display_name' will be reflected on the "Plug-in Controller' when running your plugin. Description will provide a tool-tip hint of the feature. 'Min', 'max', and 'inc' should be set for constraints. And finally, by checking the 'Change Action' box it is possible to run arbitrary code when the value is changed. 
+![feature_control_block](https://user-images.githubusercontent.com/36278576/214145730-b756849d-454c-46ac-b65b-ed3dddae71da.png)
+
+This is a generic plug-in control feature which can have various types such as integer, string, float, enum or command. Changing the 'name' creates a class variable in which the chosen value will exist for all types except command. Changing the 'display_name' will be reflected on the "Plug-in Controller' when running your plugin. Description will provide a tool-tip hint of the feature. 'Min', 'max', and 'inc' should be set for constraints. The 'Change Action' checkbox makes it possible to run arbitrary code when the value is changed. 
+The 'Save Value' checkbox option will enable the control to save it's value. These values then are automatically loaded the next time the plug-in is activated. The 'UI Mutators' checkbox will show the mutator settings that can be applied to this control. More detail on UI Mutators can be found later in this section. 
 
 The layout of this feature changes depending on the type. For example an enum feature (shown below) will have space for enum items: ![PIC-feature-enum-1_1](https://user-images.githubusercontent.com/36278576/167009947-a0ebdddb-18fc-45c9-b0b5-62c53bf06158.png)
 
