@@ -72,7 +72,7 @@ The layout of this feature changes depending on the type. For example an enum fe
 
 The command feature (shown below) will require the execution of some action: 
 ![feature_command_block](https://user-images.githubusercontent.com/36278576/214148728-44146104-30f7-4329-9001-748c384284d1.png)
-
+Notice that the Command block allows the selection of "UI Override". By clicking this option you can change the colour of the button, as well as the size. Give it a try in your next plug-in project.
 
 ***
 
