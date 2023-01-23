@@ -95,12 +95,14 @@ Blocks that are used to modify the look of the plugin, when in runtime.
 ***
 
 ### UI Modifier
+![UI_Modifier](https://user-images.githubusercontent.com/36278576/214156630-5b16ea73-9dde-4b0f-a15d-e2f892c2fe72.png)
 This is used to wrap a collection of plug-in control features into it's own CSS. This is helpful to put items into a group with a custom border, make buttons align side-by-side, or even override text styles and colours.
 
 ***
 
-### CSS Data Text
-This is used with the "UI Modifier". CSS data is written into this block and attached to the "UI Modfier -> CSS Data" connector.
+#### CSS Data Text
+Shown above, attached to the UI Modifier block.
+CSS data is written in this block, and that CSS data is passed down to those controls inside the UI Modifier block.
 
 ***
 
