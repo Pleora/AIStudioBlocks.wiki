@@ -95,11 +95,11 @@ This new block allows for the control of plugin group navigation. It also allows
 
 ![ui_call_binding](https://user-images.githubusercontent.com/36278576/214344336-3dc29536-4efa-4b54-9e81-52c5ed728234.png)
 
-When using this feature, it is required to have a "Plug-in Data Display" block added to the project, with an attached data variable to carry the state.
+When using this feature, it is required to have a "Plug-in Data Display" block added to the project's Plug-in Controls, with an attached data class member variable to carry the state.
 
 ![ui_binding](https://user-images.githubusercontent.com/36278576/214344280-c3ec7259-aabb-432d-a53d-c5a55dda967e.png)
 
-Below, an example usage to navigate plugin group pages is shown: 
+Below, an example usage to navigate plugin group pages is shown. It is worth noting that when used to jump to plugin group index, these indexes are 0-based, and the number entered in the field will adjust based on the number of plug-in groups that exist in the project. 
 
 ![ui_binding_example](https://user-images.githubusercontent.com/36278576/214348222-c9d850b0-9af0-4cee-b285-320b817d6faa.png)
 
