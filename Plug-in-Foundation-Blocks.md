@@ -13,14 +13,14 @@ These blocks are 'one of a kind' blocks of which there can be only one active in
 ***
 
 ### Source Init
-![source_init_](https://user-images.githubusercontent.com/36278576/214358936-c728211b-1dcd-43e6-9948-533aaca9f673.png)
+![source_init_](https://user-images.githubusercontent.com/36278576/214383957-900cfea1-c559-4a9b-9ae8-6bdaaf3f65ae.png)
 
 This is executed when your plugin first loads and can be used to initialize variables or any other one time code which needs to run. On a multi-source device this will run once per source.
 
 ***
 
 ### Source Deinit
-![source_init](https://user-images.githubusercontent.com/36278576/214357800-939ecdce-be81-4a8e-8633-7848e9ef1df9.png)
+![source_deinit](https://user-images.githubusercontent.com/36278576/214383935-50a4de8c-4187-41eb-928d-9e2837d4f475.png)
 
 _This is an optional block._ It is executed when your plugin exits and can be used to clean-up or close objects.
 
