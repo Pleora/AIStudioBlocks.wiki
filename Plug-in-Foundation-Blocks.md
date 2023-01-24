@@ -90,6 +90,27 @@ Enum entries are only meant to go inside a feature block of type enum. They shou
 
 ***
 
+### Plug-In Data Display
+This block allows for the display for various types of data, as well as enabling functionality to UI mutators and bindings. These blocks are placed in the Plug-in Control block, similar to the Feature blocks.
+
+![plugin_data_display](https://user-images.githubusercontent.com/36278576/214352178-b4d4327c-297f-408e-9b1d-1ca05ac63853.png)
+
+It requires a class member variable to hold the state, and they may not be shared with other Plug-In Data Display blocks.
+
+In the type dropdown, the following kinds of data display are available:
+- raw: Renders arbitrary data held in state variable. (cast to string)
+- html: Renders arbitrary HTML held in state variable.
+- json: Renders arbitrary JSON held in state variable.
+- table: Renders a python dictionary as a table, where the first column are the dictionary keys, and second column the values.
+- image: Renders an image from the gallery, where the state variable holds the image filename.
+- text_overlay: Renders a toast-style notification on the video frame, when accompanying "show_ui" variable is set to True.
+- ui_mutator: Enables the use of the "Set UI Mutator" block to hide/disable Plug-in Controls. 
+- ui_binding: Enables the use of the "Call Binding" block to trigger plug-in runtime actions, such as save/reload and plug-in group traversal.
+
+![plugin_data_display_example](https://user-images.githubusercontent.com/36278576/214355284-4270ab62-3f96-4736-9e59-ab4b7ba24b1a.png)
+
+***
+
 ### UI Binding Block
 This new block allows for the control of plugin group navigation. It also allows for making calls to Save and Refresh functions also available at plug-in runtime
 
