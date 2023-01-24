@@ -31,13 +31,6 @@ _This is an optional block._ It is executed when your plugin exits and can be us
 This block contains the plug-in control interface items in the menu below.
 
 ***
-### Plug-in Control Groups
-![](https://user-images.githubusercontent.com/36278576/167441471-144150e8-2c05-4bf6-9e74-c7bd68151962.png)
-
-This block allows the programmer to separate the Plug-in Controls into specified groups. These groups will be seen in the Plug-in Controller when the Plug-in is run. An example is shown below: 
-![](https://user-images.githubusercontent.com/36278576/167442246-815b7a2d-1010-4229-9fe6-4e2996c9daca.png)
-
-***
 
 ### Process 'img'
 ![](PIFI-process-img.png)  
@@ -47,6 +40,14 @@ This is the main entry point for image processing. There is a special variable c
 
 ## Plug-in Control Items
 Blocks used to create a plugin control interface. On a GigEVision device such as the Pleora AIGateway they become GenICam nodes.
+
+***
+
+### Plug-in Control Groups
+![](https://user-images.githubusercontent.com/36278576/167441471-144150e8-2c05-4bf6-9e74-c7bd68151962.png)
+
+This block allows the programmer to separate the Plug-in Controls into specified groups. These groups will be seen in the Plug-in Controller when the Plug-in is run. An example is shown below: 
+![](https://user-images.githubusercontent.com/36278576/167442246-815b7a2d-1010-4229-9fe6-4e2996c9daca.png)
 
 ***
 
