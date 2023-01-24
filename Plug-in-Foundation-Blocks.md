@@ -86,6 +86,10 @@ When the "UI Mutators" checkbox is selected, it reveals the group selections for
 ##### Set UI mutator block
 ![ui_mutator_setter](https://user-images.githubusercontent.com/36278576/214154828-2373725d-80da-46a8-a8c9-99b4f911fa5d.png)
 
+#### UI Mutator Example
+Below is an example usage of UI Mutator.
+
+![ui_mutator_example](https://user-images.githubusercontent.com/36278576/214386460-3801f8fc-c230-4f18-8118-d53346351a98.png)
 
 ***
 
