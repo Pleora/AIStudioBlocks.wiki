@@ -101,7 +101,7 @@ When using this feature, it is required to have a "Plug-in Data Display" block a
 
 Below, an example usage to navigate plugin group pages is shown: 
 
-![ui_binding_example](https://user-images.githubusercontent.com/36278576/214347537-a635c267-daa0-494c-9661-1f714658544f.png)
+![ui_binding_example](https://user-images.githubusercontent.com/36278576/214348222-c9d850b0-9af0-4cee-b285-320b817d6faa.png)
 
 ***
 
