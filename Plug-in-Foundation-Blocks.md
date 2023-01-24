@@ -13,7 +13,8 @@ These blocks are 'one of a kind' blocks of which there can be only one active in
 ***
 
 ### Source Init
-![](PIFI-source-init.png)  
+![source_init_](https://user-images.githubusercontent.com/36278576/214358936-c728211b-1dcd-43e6-9948-533aaca9f673.png)
+
 This is executed when your plugin first loads and can be used to initialize variables or any other one time code which needs to run. On a multi-source device this will run once per source.
 
 ***
