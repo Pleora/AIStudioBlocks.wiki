@@ -91,14 +91,17 @@ Enum entries are only meant to go inside a feature block of type enum. They shou
 ***
 
 ### UI Binding Block
+This new block allows for the control of plugin group navigation. It also allows for making calls to Save and Refresh functions also available at plug-in runtime
 
 ![ui_call_binding](https://user-images.githubusercontent.com/36278576/214344336-3dc29536-4efa-4b54-9e81-52c5ed728234.png)
 
-This new block allows for the control of plugin group navigation. It also allows for making calls to Save and Refresh functions also available at plug-in runtime
+When using this feature, it is required to have a "Plug-in Data Display" block added to the project, with an attached data variable to carry the state.
 
 ![ui_binding](https://user-images.githubusercontent.com/36278576/214344280-c3ec7259-aabb-432d-a53d-c5a55dda967e.png)
 
-When using this feature, it is required to have a "Plug-in Data Display" block added to the project, with an attached data variable to carry the state:
+Below, an example usage to navigate plugin group pages is shown: 
+
+![ui_binding_example](https://user-images.githubusercontent.com/36278576/214347537-a635c267-daa0-494c-9661-1f714658544f.png)
 
 ***
 
