@@ -27,13 +27,15 @@ _This is an optional block._ It is executed when your plugin exits and can be us
 ***
 
 ### Plug-in Control
-![](PIFI-plugin-control.png)  
+![plugin_control](https://user-images.githubusercontent.com/36278576/214384224-2a383d07-2ea0-4e8a-8a6b-4c74d842766e.png)
+ 
 This block contains the plug-in control interface items in the menu below.
 
 ***
 
 ### Process 'img'
-![](PIFI-process-img.png)  
+![process_img](https://user-images.githubusercontent.com/36278576/214384243-5fb4e964-1cb9-425d-aa83-5f6f983e375b.png)
+
 This is the main entry point for image processing. There is a special variable called 'img' which is the frame captured by the camera. When this block of instructions finishes, whatever is in the img variable will be transmitted.
 
 ***
