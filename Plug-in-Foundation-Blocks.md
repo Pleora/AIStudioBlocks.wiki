@@ -94,7 +94,7 @@ Notice that the Command block allows the selection of "UI Override". By clicking
 
 #### UI Mutator Option
 ![ui_mutator](https://user-images.githubusercontent.com/36278576/214152453-7fb77e52-c151-4907-bb96-ad794f4f8549.png)
-When the "UI Mutators" checkbox is selected, it reveals the group selections for that control. The group name is user-defined and can be used alongside the "Set UI mutator" block to show/hide, disable/enable that control.
+When the "UI Mutators" checkbox is selected, it reveals the group selections for that control. The group name is user-defined and can be used alongside the "Set UI mutator" block to show/hide, disable/enable that control. In this context, groups are linked features, where if you want to have a feature displayed only dependent on other specific values of other features, you would use the “UI Mutator” option to achieve this with the group concept. See the example below for more information. Note, this functionality is only available for plug-in projects and is not related to GenICam nodes IsAvailable/IsImplmented functionality, so it will not be applied for plug-ins. 
 
 ##### Set UI mutator block
 ![ui_mutator_setter](https://user-images.githubusercontent.com/36278576/214154828-2373725d-80da-46a8-a8c9-99b4f911fa5d.png)
