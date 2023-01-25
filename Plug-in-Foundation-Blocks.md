@@ -105,6 +105,10 @@ Below is an example usage of UI Mutator.
 
 ![ui_mutator_example](https://user-images.githubusercontent.com/36278576/214386460-3801f8fc-c230-4f18-8118-d53346351a98.png)
 
+Below is an example Plug-in Project using the UI Mutator. The first group is disabled, the second is hidden and the third is untouched.
+
+![UI_Mutator_plugin_Ctrl](https://user-images.githubusercontent.com/36278576/214692763-2e932b9d-1187-433d-a0eb-9133ba06f0d5.png)
+
 ***
 
 ### Enum
