@@ -168,6 +168,20 @@ This is used to wrap a collection of plug-in control features into it's own Casc
 Shown above, attached to the "UI Modifier" block.
 CSS data is written in this block, and that Cascading Style Sheet (CSS) data is passed down to those controls inside the "UI Modifier" block.
 
+##### Example 1
+Using the following Cascading Style Sheet (CSS), we can render a rounded border:
+![UI_Modifier_Example1](https://user-images.githubusercontent.com/36278576/214709762-7d16d5c8-39ab-484b-890b-574e660b07a2.png)
+
+Running this plug-in will result in the following appearance:
+![UI_Modifier_Example1_ctrl](https://user-images.githubusercontent.com/36278576/214709816-f7f0b706-64ef-47a2-a4ec-a3123e533418.png)
+
+##### Example 2
+Using the following Cascading Style Sheet (CSS), we can also render buttons side-by-side:
+![UI_Modifier_Example2](https://user-images.githubusercontent.com/36278576/214711259-37067f4e-2274-414a-b6bf-0f20297c8c90.png)
+
+Running this plug-in will result in the following appearance:
+![UI_Modifier_Example2_ctrl](https://user-images.githubusercontent.com/36278576/214711276-04aad9fc-a98b-4546-8cb9-9ecfd24ae896.png)
+
 ***
 
 ## Image Handling
