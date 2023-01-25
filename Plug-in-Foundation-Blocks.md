@@ -111,35 +111,8 @@ Below is an example Plug-in Project using the UI Mutator. The first group is dis
 
 ***
 
-### Enum
-![](PICI-enum.png)  
-Enum entries are only meant to go inside a feature block of type enum. They should have both numerical and text values. The numerical values must be unique.
-
-***
-
-### Plug-In Data Display
-This block allows for the display for various types of data, as well as enabling functionality to UI mutators and bindings. These blocks are placed in the Plug-in Control block, similar to the Feature blocks.
-
-![plugin_data_display](https://user-images.githubusercontent.com/36278576/214352178-b4d4327c-297f-408e-9b1d-1ca05ac63853.png)
-
-It requires a class member variable to hold the state, and they may not be shared with other Plug-In Data Display blocks.
-
-In the type dropdown, the following kinds of data display are available:
-- raw: Renders arbitrary data held in state variable. (cast to string)
-- html: Renders arbitrary HTML held in state variable.
-- json: Renders arbitrary JSON held in state variable.
-- table: Renders a python dictionary as a table, where the first column are the dictionary keys, and second column the values.
-- image: Renders an image from the gallery, where the state variable holds the image filename.
-- text_overlay: Renders a toast-style notification on the video frame, when accompanying "show_ui" variable is set to True.
-- ui_mutator: Enables the use of the "Set UI Mutator" block to hide/disable Plug-in Controls. 
-- ui_binding: Enables the use of the "Call Binding" block to trigger plug-in runtime actions, such as save/reload and plug-in group traversal.
-
-![plugin_data_display_example](https://user-images.githubusercontent.com/36278576/214355284-4270ab62-3f96-4736-9e59-ab4b7ba24b1a.png)
-
-***
-
 ### UI Binding Block
-This new block allows for the control of plugin group navigation. It also allows for making calls to Save and Refresh functions also available at plug-in runtime
+This block allows for the control of plug-in group navigation. It also allows for making calls to Save and Refresh functions which is also available at plug-in runtime. Note that this functionality is only applicable for plug-in projects.
 
 ![ui_call_binding](https://user-images.githubusercontent.com/36278576/214344336-3dc29536-4efa-4b54-9e81-52c5ed728234.png)
 
@@ -147,26 +120,53 @@ When using this feature, it is required to have a "Plug-in Data Display" block a
 
 ![ui_binding](https://user-images.githubusercontent.com/36278576/214344280-c3ec7259-aabb-432d-a53d-c5a55dda967e.png)
 
-Below, an example usage to navigate plugin group pages is shown. It is worth noting that when used to jump to plugin group index, these indexes are 0-based, and the number entered in the field will adjust based on the number of plug-in groups that exist in the project. 
+Below presents an example and shows how to navigate between plug-in group pages. It is worth noting that when used to jump a plug-in group index, these indexes are 0-based, and the number entered in the field will adjust based on the number of plug-in groups that exist in the plug-in project. 
 
 ![ui_binding_example](https://user-images.githubusercontent.com/36278576/214348222-c9d850b0-9af0-4cee-b285-320b817d6faa.png)
 
 ***
 
+### Enum
+![](PICI-enum.png)  
+Enum entries are only meant to go inside a feature block of type enum. They should have both numerical and text values. The numerical values must be unique.
+
+***
+
+### Plug-In Data Display
+This block allows for the display for various types of data, as well as enabling functionality to "UI Mutators" and "UI Bindings". These blocks are placed in the Plug-in Control block, similar to the Plug-In Control Feature blocks. Note that this functionality is only available for plug-in projects.
+
+![plugin_data_display](https://user-images.githubusercontent.com/36278576/214352178-b4d4327c-297f-408e-9b1d-1ca05ac63853.png)
+
+It requires a class member variable to hold the state, and these class member variables may NOT be shared with other Plug-In Data Display blocks.
+
+In the type dropdown, the following kinds of data display are available:
+- _raw_: Renders arbitrary data held in state variable. (cast to string)
+- _html_: Renders arbitrary HTML held in state variable.
+- _json_: Renders arbitrary JSON held in state variable.
+- _table_: Renders a python dictionary as a table, where the first column are the dictionary keys, and second column the values.
+- _image_: Renders an image from the Gallery, where the state variable holds the image filename.
+- _text_overlay_: Renders a toast-style notification on the video frame, when accompanying "show_ui" variable is set to True.
+- _ui_mutator_: Enables the use of the "Set UI Mutator" block to hide/disable Plug-in Controls. 
+- _ui_binding_: Enables the use of the "Call Binding" block to trigger plug-in runtime actions, such as save/reload and to move between different plug-in groups.
+
+![plugin_data_display_example](https://user-images.githubusercontent.com/36278576/214355284-4270ab62-3f96-4736-9e59-ab4b7ba24b1a.png)
+
+***
+
 ## UI Blocks
-Blocks that are used to modify the look of the plugin, when in runtime. 
+Blocks that are used to modify the look of the plug-in, when in runtime. Note that these blocks are only applicable for plug-in projects. 
 
 ***
 
 ### UI Modifier
 ![UI_Modifier](https://user-images.githubusercontent.com/36278576/214156630-5b16ea73-9dde-4b0f-a15d-e2f892c2fe72.png)
-This is used to wrap a collection of plug-in control features into it's own CSS. This is helpful to put items into a group with a custom border, make buttons align side-by-side, or even override text styles and colours.
+This is used to wrap a collection of plug-in control features into it's own Cascading Style Sheet (CSS). This is helpful to put items into a group with a custom border, make buttons align side-by-side, or even override text styles and colours. This is only applicable for plug-in control features as part of a plug-in project, it has no applicability to GenICam nodes within a plug-in. 
 
 ***
 
 #### CSS Data Text
-Shown above, attached to the UI Modifier block.
-CSS data is written in this block, and that CSS data is passed down to those controls inside the UI Modifier block.
+Shown above, attached to the "UI Modifier" block.
+CSS data is written in this block, and that Cascading Style Sheet (CSS) data is passed down to those controls inside the "UI Modifier" block.
 
 ***
 
