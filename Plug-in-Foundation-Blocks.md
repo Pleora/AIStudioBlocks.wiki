@@ -51,6 +51,9 @@ Blocks used to create a plug-in controller interface for plug-in projects. On a 
 This block allows the programmer to separate the Plug-in Controls into specified groups. These groups will be seen in the Plug-in Controller when the Plug-in project is run. Note that currently, these do not create GenICam categories for plug-ins. An example is shown below:  
 ![](https://user-images.githubusercontent.com/36278576/167442246-815b7a2d-1010-4229-9fe6-4e2996c9daca.png)
 
+When this code is generated and the plug-in is run, it will appear like this in the Plug-in Controller:
+![plugin_group_pg1](https://user-images.githubusercontent.com/36278576/214613079-dfe37f91-9d79-4a4c-901e-91be4f65dcbf.png)  ![plugin_group_pg2](https://user-images.githubusercontent.com/36278576/214613098-b7f718f8-f743-4c78-a22f-b42db16abf3e.png)
+
 ***
 
 ### Create ROI
