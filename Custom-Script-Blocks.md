@@ -8,6 +8,21 @@ Note: This section is still a WIP.
 ## Uploading custom code
 From the Blockly workspace you can upload custom code. The custom code must follow a certain interface to work:
 
+```python
+# Filename: my_custom_code.py
+# Imports as needed
+import math
+
+# Init function
+def my_custom_code_init(params_in):
+    (arg1, arg2, <...>, argN, *overflow) = params_in
+    # Continue Python code
+
+def my_custom_code(params_in):
+    (arg1, arg2, <...>, argN, *overflow) = params_in
+    # Continue Python code
+
+```
 TODO
 
 ***
