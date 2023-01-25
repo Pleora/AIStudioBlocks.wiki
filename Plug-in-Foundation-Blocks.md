@@ -29,7 +29,7 @@ _This is an optional block._ It is executed when your plugin exits and can be us
 ### Plug-in Control
 ![plugin_control](https://user-images.githubusercontent.com/36278576/214384224-2a383d07-2ea0-4e8a-8a6b-4c74d842766e.png)
  
-This block contains the plug-in control interface items in the menu below.
+This block contains the plug-in control interface items in the menu below. For plug-ins, which can be exported and run on Pleora’s AI Gateway or within Pleora’s AI Gateway Software offering, this creates GenICam nodes. Note that plug-ins can also be run from within eBUS Studio or it’s associated runtime application. For plug-in projects, this creates user-interface elements for use within eBUS Studio’s live camera feed view’s plug-in controller interface. Plug-in projects can be run within Pleora’s eBUS Studio or within Pleora’s eBUS Studio runtime packages.
 
 ***
 
@@ -41,14 +41,14 @@ This is the main entry point for image processing. There is a special variable c
 ***
 
 ## Plug-in Control Items
-Blocks used to create a plugin control interface. On a GigEVision device such as the Pleora AIGateway they become GenICam nodes.
+Blocks used to create a plug-in controller interface for plug-in projects. On a GigE Vision device such as the Pleora’s AI Gateway or within Pleora’s AI Gateway Software these blocks become GenICam nodes. 
 
 ***
 
 ### Plug-in Control Groups
 ![](https://user-images.githubusercontent.com/36278576/167441471-144150e8-2c05-4bf6-9e74-c7bd68151962.png)
 
-This block allows the programmer to separate the Plug-in Controls into specified groups. These groups will be seen in the Plug-in Controller when the Plug-in is run. An example is shown below: 
+This block allows the programmer to separate the Plug-in Controls into specified groups. These groups will be seen in the Plug-in Controller when the Plug-in project is run. Note that currently, these do not create GenICam categories for plug-ins. An example is shown below:  
 ![](https://user-images.githubusercontent.com/36278576/167442246-815b7a2d-1010-4229-9fe6-4e2996c9daca.png)
 
 ***
