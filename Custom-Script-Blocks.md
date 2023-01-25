@@ -5,7 +5,7 @@ Note: This section is still a WIP.
 
 ***
 
-## Uploading custom code
+## Custom Code
 From the Blockly workspace you can upload custom code. The custom code must follow a certain interface to work:
 
 ```python
