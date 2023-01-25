@@ -59,22 +59,22 @@ When this code is generated and the plug-in is run, it will appear like this in 
 
 ### Create ROI
 ![](PICI-create-ROI.png)  
-This block creates four plug-in control nodes for x, y, width and height and stores them as class variables. Change the default 'window' to another name to customize these variables. A fifth dynamic variable is created which is a rectangle object that can be used for various drawing and cropping functions. Use the numeric fields to set an initial value.
+This block creates four plug-in control nodes for x, y, width and height and stores them as class variables. Change the default 'window' to another name to customize these variables. A fifth dynamic variable is created which is a rectangle object that can be used for various drawing and cropping functions. Use the numeric fields to set an initial value. Applicable to both plug-ins and plug-in projects. 
 
 ***
 
 ### Create Color
 ![](PICI-create-color.png)  
-This block creates three plug-in control nodes for the components of a color and stores them as class variables. Change the default 'color' to another name to customize these variables and optionally change the color space for RGB or HSV. A fourth dynamic variable is created which is a color object that can be used for various drawing and filtering functions. Use the numeric fields to set an initial value.
+This block creates three plug-in control nodes for the components of a color and stores them as class variables. Change the default 'color' to another name to customize these variables and optionally change the color space for RGB or HSV. A fourth dynamic variable is created which is a color object that can be used for various drawing and filtering functions. Use the numeric fields to set an initial value. Applicable to both plug-ins and plug-in projects. 
 
 ***
 
 ### Plug-in Control Feature
 ![feature_control_block](https://user-images.githubusercontent.com/36278576/214145730-b756849d-454c-46ac-b65b-ed3dddae71da.png)
 
-This is a generic plug-in control feature which can have various types such as integer, string, float, enum or command. Changing the 'name' creates a class variable in which the chosen value will exist for all types except command. Changing the 'display_name' will be reflected on the "Plug-in Controller' when running your plugin. Description will provide a tool-tip hint of the feature. 'Min', 'max', and 'inc' should be set for constraints. The 'Change Action' checkbox makes it possible to run arbitrary code when the value is changed. 
+This is a generic plug-in control feature which can have various types such as integer, string, float, enumeration (enum) or command. Changing the 'name' creates a class variable in which the chosen value will exist for all types except command. Changing the 'display_name' will be reflected on the "Plug-in Controller' when running your plug-in project. For plug-ins, it will create GenICam nodes which will be displayed with the name in compatible GigE Vision software’s GenICam interface (i.e. the name is the GenICam Feature Name). Description will provide a tool-tip hint of the feature. 'Min', 'max', and 'inc' should be set for constraints. The 'Change Action' checkbox makes it possible to run arbitrary code when the value is changed. 
 
-The 'Save Value' checkbox option will enable the control to save it's value. These values then are automatically loaded the next time the plug-in is activated. The 'UI Mutators' checkbox will show the mutator settings that can be applied to this control. More detail on UI Mutators can be found later in this section. 
+The 'Save Value' checkbox option will enable the control to save it's value. These values then are automatically loaded the next time the plug-in is activated. This is currently only applicable for plug-in projects and will not have any effect on GenICam node persistence in a plug-in (i.e. does not set the GenICam Streamable attribute of a GenICam node). The "UI Mutators" checkbox will show the mutator settings that can be applied to this control. More detail on "UI Mutators" can be found later in this section. Note that the “UI Mutators” functionality is only applicable for plug-in projects.
 
 The layout of this feature changes depending on the type. For example an enum feature (shown below) will have space for enum items: 
 ![feature_enum_block](https://user-images.githubusercontent.com/36278576/214148679-4c4ab710-cba1-488e-be74-7b6b41f043f4.png)
@@ -82,7 +82,7 @@ The layout of this feature changes depending on the type. For example an enum fe
 
 The command feature (shown below) will require the execution of some action: 
 ![feature_command_block](https://user-images.githubusercontent.com/36278576/214148728-44146104-30f7-4329-9001-748c384284d1.png)
-Notice that the Command block allows the selection of "UI Override". By clicking this option you can change the colour of the button, as well as the size. Give it a try in your next plug-in project.
+Notice that the Command block allows the selection of "UI Override". By clicking this option you can change the colour of the button, as well as the size. Give it a try in your next plug-in project. The “UI Override” functionality is only applicable for plug-in projects. 
 
 #### UI Mutator Option
 ![ui_mutator](https://user-images.githubusercontent.com/36278576/214152453-7fb77e52-c151-4907-bb96-ad794f4f8549.png)
