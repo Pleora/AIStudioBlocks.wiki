@@ -10,19 +10,32 @@ From the Blockly workspace you can upload custom code. The custom code must foll
 
 ```python
 # Filename: my_custom_code.py
+
 # Imports as needed
 import math
 
-# Init function
+# Globals/Consts as needed
+MAGIC_NUMBER = 123
+
+# Required! Init function
 def my_custom_code_init(params_in):
     (arg1, arg2, <...>, argN, *overflow) = params_in
     # Continue Python code
 
+# Required! Normal run function 
 def my_custom_code(params_in):
     (arg1, arg2, <...>, argN, *overflow) = params_in
     # Continue Python code
 
+# Optional. Other functions to support your custom code.
+def extra_function():
+    # Do some extra functions
+    pass
+
 ```
+
+Note that the required function names contain the name of the file. This format is required to run the custom codes from your Plug-in Projects.
+
 TODO
 
 ***
