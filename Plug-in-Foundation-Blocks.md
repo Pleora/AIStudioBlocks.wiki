@@ -84,11 +84,21 @@ The command feature (shown below) will require the execution of some action:
 ![feature_command_block](https://user-images.githubusercontent.com/36278576/214148728-44146104-30f7-4329-9001-748c384284d1.png)
 Notice that the Command block allows the selection of "UI Override". By clicking this option you can change the colour of the button, as well as the size. Give it a try in your next plug-in project. The “UI Override” functionality is only applicable for plug-in projects. 
 
+##### UI Override Button Sizes
+
+![UI_Modifier_sizes](https://user-images.githubusercontent.com/36278576/214632783-40a601b0-9e5a-4b37-b29b-2f90ecee1394.png)
+
+##### UI Override Button Colouring
+
+![UI_Modifier_colours](https://user-images.githubusercontent.com/36278576/214632833-3c69e680-5d68-478a-b9ff-32f99d6d6684.png)
+
 #### UI Mutator Option
 ![ui_mutator](https://user-images.githubusercontent.com/36278576/214152453-7fb77e52-c151-4907-bb96-ad794f4f8549.png)
 When the "UI Mutators" checkbox is selected, it reveals the group selections for that control. The group name is user-defined and can be used alongside the "Set UI mutator" block to show/hide, disable/enable that control.
+
 ##### Set UI mutator block
 ![ui_mutator_setter](https://user-images.githubusercontent.com/36278576/214154828-2373725d-80da-46a8-a8c9-99b4f911fa5d.png)
+This block is used to apply the desired changes to the controls that are part of the named group. The "datavar" must be the same class variable set on the "plug-in data display" block.
 
 #### UI Mutator Example
 Below is an example usage of UI Mutator.
