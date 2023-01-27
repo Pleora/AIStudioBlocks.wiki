@@ -52,6 +52,6 @@ This block is used to pass initialization data/information into the custom code,
 
 This block invokes the custom code function in the custom code file. Similar to the "Custom Code Init" block, the input field is used the same way. The resulting code here would be: `plc_light_set([0, "data", True])`
 
-The output can be put into a variable and used as needed in your plug-in project.
+The output can be put into a variable and used as needed in your plug-in project. See the example code snippet above for usage.
 
 ***
