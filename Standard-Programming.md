@@ -1,4 +1,4 @@
-![](menu-standard.png)
+![image](https://user-images.githubusercontent.com/36278576/218165048-4a21a185-e02f-4243-8352-06b705a7c0b7.png)
 
 ***
 
@@ -6,6 +6,35 @@
 Most of these standard programming blocks are documented in the [Blockly](https://github.com/google/blockly/wiki) wiki. The Pleora Plug-in Designer blocks are somewhat different because the program (plug-in) that is created is a Python class rather than a simple program. This means that in addition to regular locally scoped variables there are also class variables which can be accessed anywhere within the code. Methods are used rather than functions which means that they will always have access to the class variables which have been created.  
 
 ***
+## Time Blocks
+
+In addition to the Blockly standard blocks, we have added Time related functionality.
+
+![image](https://user-images.githubusercontent.com/36278576/218165724-0c30e393-966b-4862-81fa-4f21bf28e926.png)
+
+### New Timer
+
+![image](https://user-images.githubusercontent.com/36278576/218166763-c1a94226-592c-415d-8ddc-3f563eb95721.png)
+
+This block will create and return a Timer object that later is used with "timer control" and "timer print". Use this with your class variable assignment.
+
+### Timer Control
+
+![image](https://user-images.githubusercontent.com/36278576/218166786-f9f16cfb-1dec-404f-854e-698c17d735c5.png)
+
+This block uses your newly assigned class variable to performs the usual timer actions: start timer, stop timer, reset timer. Use it anywhere in your plug-in project.
+
+### Timer Print
+
+![image](https://user-images.githubusercontent.com/36278576/218166805-3b72198b-9570-4684-83de-84f98dc1a03a.png)
+
+This block uses your newly assigned class variable to print out the elapsed time of that Timer object. It may be used in 3 modes: HH:MM:SS format, decimal seconds format or a debug style print (for console printing).
+
+### Sleep
+
+![image](https://user-images.githubusercontent.com/36278576/218166832-f83bdaa0-85aa-4843-883b-9c1b154df21f.png)
+
+The sleep block will put a blocking sleep into your plug-in project. You can either specify a fixed integer for the sleep duration in milliseconds, or tie it to a GenApi control for runtime adjustment. It can also be programmatically set with an integer variable.
 
 ## Class Methods
 
