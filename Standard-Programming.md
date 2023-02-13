@@ -8,7 +8,7 @@ Most of these standard programming blocks are documented in the [Blockly](https:
 ***
 ## Time Blocks
 
-In addition to the Blockly standard blocks, we have added Time related functionality.
+In addition to the Blockly standard blocks, Time related functionality has been added.
 
 ![image](https://user-images.githubusercontent.com/36278576/218165724-0c30e393-966b-4862-81fa-4f21bf28e926.png)
 
@@ -16,25 +16,35 @@ In addition to the Blockly standard blocks, we have added Time related functiona
 
 ![image](https://user-images.githubusercontent.com/36278576/218166763-c1a94226-592c-415d-8ddc-3f563eb95721.png)
 
-This block will create and return a Timer object that later is used with "timer control" and "timer print". Use this with your class variable assignment.
+This block will create and return a Timer object that later is used with Timer Control and Timer Print. Use this with your class variable assignment.
 
 ### Timer Control
 
 ![image](https://user-images.githubusercontent.com/36278576/218166786-f9f16cfb-1dec-404f-854e-698c17d735c5.png)
 
-This block uses your newly assigned class variable to performs the usual timer actions: start timer, stop timer, reset timer. Use it anywhere in your plug-in project.
+This block uses your newly assigned class variable to perform the usual timer actions. These include: 
+- Start Timer, 
+- Stop Timer, 
+- Reset Timer. 
+
+This can be used anywhere in your plug-in project and is not limited to Plug-In Control features as it is shown above as an example.
 
 ### Timer Print
 
 ![image](https://user-images.githubusercontent.com/36278576/218166805-3b72198b-9570-4684-83de-84f98dc1a03a.png)
 
-This block uses your newly assigned class variable to print out the elapsed time of that Timer object. It may be used in 3 modes: HH:MM:SS format, decimal seconds format or a debug style print (for console printing).
+This block uses your newly assigned class variable to print out the elapsed time of that Timer object. It may be used in 3 modes: 
+* HH:MM:SS format, 
+* decimal seconds format, or a 
+* debug style print (for console printing).
+
+While the above example illustrates printing the times to the live camera feed video display, the Timer Print functionality can also be used to write timer data to a database or a PDF file for example in conjunction with a custom script.  
 
 ### Sleep
 
 ![image](https://user-images.githubusercontent.com/36278576/218166832-f83bdaa0-85aa-4843-883b-9c1b154df21f.png)
 
-The sleep block will put a blocking sleep into your plug-in project. You can either specify a fixed integer for the sleep duration in milliseconds, or tie it to a GenApi control for runtime adjustment. It can also be programmatically set with an integer variable.
+The Sleep block will put a blocking sleep into your plug-in project. You can either specify a fixed integer for the sleep duration in milliseconds, or tie it to a GenApi control for runtime adjustment. It can also be programmatically set with an integer variable.
 
 ## Class Methods
 
