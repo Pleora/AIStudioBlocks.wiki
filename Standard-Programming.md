@@ -42,7 +42,7 @@ While the above example illustrates printing the times to the live camera feed v
 
 ### Sleep
 
-<img width="196" alt="image" src="https://user-images.githubusercontent.com/36278576/224088711-e5bab9d3-4894-4207-91f6-fc162f788365.png">
+<img width="391" alt="image" src="https://user-images.githubusercontent.com/36278576/224088711-e5bab9d3-4894-4207-91f6-fc162f788365.png">
 
 The Sleep block will put a blocking sleep into your plug-in project. You can either specify a fixed integer for the sleep duration in milliseconds, or tie it to a GenApi control for runtime adjustment. It can also be programmatically set with an integer variable.
 
