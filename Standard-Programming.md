@@ -10,7 +10,7 @@ Most of these standard programming blocks are documented in the [Blockly](https:
 
 In addition to the Blockly standard blocks, Time related functionality has been added.
 
-![image](https://user-images.githubusercontent.com/36278576/218165724-0c30e393-966b-4862-81fa-4f21bf28e926.png)
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/36278576/224091326-32f14c76-4e6b-4889-92b8-90a6092f3241.png">
 
 ### New Timer
 
